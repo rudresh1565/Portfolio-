@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudra | Developer Portfolio</title>
+  <meta name="description" content="Minimalist, analytic-style developer portfolio showcasing projects, skills, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-shell">
+      <a href="#hero" class="logo" aria-label="Home">
+        <span class="logo-mark"></span>
+        <span class="logo-text">Rudra.dev</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Toggle dark and light mode"
+        aria-pressed="false"
+      >
+        <span class="theme-toggle-icon theme-toggle-icon--light" aria-hidden="true">◐</span>
+        <span class="theme-toggle-icon theme-toggle-icon--dark" aria-hidden="true">◑</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-shell">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">Electrical &amp; Computer Engineering · 3rd Year</p>
+          <h1 id="hero-title" class="hero-title">
+            Designing future‑ready <span class="accent">systems</span> in hardware and code.
+          </h1>
+          <p class="hero-subtitle">
+            I’m a third‑year Electrical and Computer Engineering student with growing interests in
+            electric vehicles, embedded systems, web development, programming, and AI/ML‑driven tools.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-scroll-target="#projects">
+              View selected work
+            </button>
+            <button class="btn btn-ghost" type="button" data-scroll-target="#contact">
+              Connect with me
+            </button>
+          </div>
+          <dl class="hero-metrics" aria-label="Summary metrics">
+            <div class="metric">
+              <dt>Core Stack</dt>
+              <dd>MATLAB · Python · C/C++ · Java · HTML/CSS/JS</dd>
+            </div>
+            <div class="metric">
+              <dt>Focus Areas</dt>
+              <dd>EV Systems · Embedded &amp; Control · Web &amp; AI‑assisted workflows</dd>
+            </div>
+          </dl>
+        </div>
+        <aside class="hero-panel reveal" aria-label="Snapshot">
+          <div class="hero-panel-section">
+            <h2 class="hero-panel-title">Profile</h2>
+            <p class="hero-panel-text">
+              I study Electrical and Computer Engineering with a focus on how electronics, software,
+              and intelligent tools can work together to build reliable, real‑world systems.
+            </p>
+          </div>
+          <div class="hero-panel-section">
+            <h2 class="hero-panel-title">Currently</h2>
+            <p class="hero-panel-text">
+              Exploring EV charging concepts, embedded hardware projects, modern web interfaces, and
+              AI‑assisted workflows for faster prototyping and experimentation.
+            </p>
+          </div>
+        </aside>
+
+        <div class="hero-strip reveal" aria-label="Highlighted work">
+          <div class="hero-strip-label">Featured focus</div>
+          <div class="hero-strip-items">
+            <span class="hero-strip-item">EV Wireless Charger Concept</span>
+            <span class="hero-strip-item">Embedded System Prototypes</span>
+            <span class="hero-strip-item">Brake System Analysis</span>
+            <span class="hero-strip-item">DaVinci Resolve Edits</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section--border" aria-labelledby="projects-title">
+      <div class="shell">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Selected work</p>
+          <div class="section-header-main">
+            <h2 id="projects-title" class="section-title">Projects</h2>
+            <p class="section-description">
+              A curated set of projects spanning interface design, algorithms, documentation, and
+              application architecture.
+            </p>
+          </div>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <header class="project-card-header">
+              <h3 class="project-title">Electric Vehicle Wireless Charger</h3>
+              <p class="project-tagline">Concept design and analysis for contactless EV charging.</p>
+            </header>
+            <div class="project-body">
+              <p class="project-summary">
+                Explored coil design, power transfer efficiency, and control logic for a safe,
+                efficient wireless charging solution for electric vehicles.
+              </p>
+              <dl class="project-meta">
+                <div>
+                  <dt>Tech</dt>
+                  <dd>MATLAB/Simulink · Circuit simulation · Control theory</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Power electronics · Magnetic coupling · System efficiency</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="project-overlay" aria-hidden="true">
+              <div class="project-overlay-inner">
+                <p class="overlay-label">Engineering Notes</p>
+                <ul class="overlay-list">
+                  <li>Simulated different coil geometries and distances for optimal transfer.</li>
+                  <li>Evaluated trade‑offs between efficiency, safety, and implementation cost.</li>
+                  <li>Documented assumptions, equations, and limitations for future hardware work.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <header class="project-card-header">
+              <h3 class="project-title">Embedded System Projects</h3>
+              <p class="project-tagline">Hands‑on microcontroller experiments and prototypes.</p>
+            </header>
+            <div class="project-body">
+              <p class="project-summary">
+                Built small embedded projects to understand sensors, actuators, and real‑time
+                behaviour using microcontrollers and simulation tools.
+              </p>
+              <dl class="project-meta">
+                <div>
+                  <dt>Tech</dt>
+                  <dd>C/C++ · Microcontrollers · Proteus · MATLAB</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Hardware interfacing · Real‑time control · Fault handling</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="project-overlay" aria-hidden="true">
+              <div class="project-overlay-inner">
+                <p class="overlay-label">Highlights</p>
+                <ul class="overlay-list">
+                  <li>Prototyped sensor‑driven control loops and simple communication protocols.</li>
+                  <li>Used simulation to debug hardware behaviour before wiring real circuits.</li>
+                  <li>Documented each build with schematics, timing notes, and lessons learned.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <header class="project-card-header">
+              <h3 class="project-title">Brake Engineering Exploration</h3>
+              <p class="project-tagline">Analysis of braking forces, safety margins, and design trade‑offs.</p>
+            </header>
+            <div class="project-body">
+              <p class="project-summary">
+                Investigated how braking systems behave under different loads and conditions,
+                connecting mechanical models with control and safety requirements.
+              </p>
+              <dl class="project-meta">
+                <div>
+                  <dt>Tech</dt>
+                  <dd>MATLAB · Simulation tools · Engineering calculations</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Vehicle dynamics · Safety factors · System modelling</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="project-overlay" aria-hidden="true">
+              <div class="project-overlay-inner">
+                <p class="overlay-label">Insights</p>
+                <ul class="overlay-list">
+                  <li>Compared theoretical braking distances with simulated road conditions.</li>
+                  <li>Explored how heat, friction, and material choices impact performance.</li>
+                  <li>Summarized key constraints for designing safer braking systems.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal">
+            <header class="project-card-header">
+              <h3 class="project-title">DaVinci Resolve Edits</h3>
+              <p class="project-tagline">Story‑driven video edits exploring motion and pacing.</p>
+            </header>
+            <div class="project-body">
+              <p class="project-summary">
+                Edited short videos in DaVinci Resolve to experiment with cuts, colour grading, and
+                motion graphics while keeping narratives clear and engaging.
+              </p>
+              <dl class="project-meta">
+                <div>
+                  <dt>Tech</dt>
+                  <dd>DaVinci Resolve · Colour grading · Audio balancing</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Visual storytelling · Rhythm · Presentation</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="project-overlay" aria-hidden="true">
+              <div class="project-overlay-inner">
+                <p class="overlay-label">Creative Notes</p>
+                <ul class="overlay-list">
+                  <li>Used colour and contrast to guide attention in each frame.</li>
+                  <li>Matched audio and transitions to emphasise key moments.</li>
+                  <li>Exported clean versions suitable for sharing in a portfolio.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="shell">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Capabilities</p>
+          <div class="section-header-main">
+            <h2 id="skills-title" class="section-title">Skills</h2>
+            <p class="section-description">
+              A snapshot of the tools and languages I rely on most, with emphasis on practical,
+              production‑ready usage.
+            </p>
+          </div>
+        </header>
+
+        <div class="skills-layout reveal">
+          <div class="skills-list" role="tablist" aria-label="Skill areas">
+            <button
+              class="skill-pill is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="skill-panel-matlab"
+              data-skill="matlab"
+            >
+              MATLAB
+            </button>
+            <button
+              class="skill-pill"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-panel-solidworks"
+              data-skill="solidworks"
+            >
+              SolidWorks
+            </button>
+            <button
+              class="skill-pill"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-panel-davinci"
+              data-skill="davinci"
+            >
+              DaVinci Resolve
+            </button>
+            <button
+              class="skill-pill"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-panel-proteus"
+              data-skill="proteus"
+            >
+              Proteus
+            </button>
+            <button
+              class="skill-pill"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-panel-java"
+              data-skill="java"
+            >
+              Java
+            </button>
+            <button
+              class="skill-pill"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-panel-python"
+              data-skill="python"
+            >
+              Python
+            </button>
+            <button
+              class="skill-pill"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-panel-cpp"
+              data-skill="cpp"
+            >
+              C/C++
+            </button>
+          </div>
+
+          <div class="skills-panel" aria-live="polite">
+            <!-- Panels are populated/updated by JS using data below -->
+            <article class="skills-panel-inner" id="skill-panel-matlab" role="tabpanel">
+              <!-- JS will inject initial content -->
+            </article>
+          </div>
+        </div>
+
+        <!-- Hidden JSON-like data for skills (read by JS) -->
+        <script id="skills-data" type="application/json">
+          {
+            "matlab": {
+              "title": "MATLAB",
+              "summary": "Numerical analysis, simulation, and visualization for electrical and mechanical systems.",
+              "bullets": [
+                "Modelled EV charging and braking behaviour with plots for comparison.",
+                "Used scripts to explore parameter sweeps and sensitivity analysis.",
+                "Documented simulations clearly so results can be repeated and extended."
+              ],
+              "levels": [
+                { "label": "Simulation & plots", "value": 88 },
+                { "label": "Control & signals", "value": 82 },
+                { "label": "Automation scripts", "value": 78 }
+              ]
+            },
+            "solidworks": {
+              "title": "SolidWorks",
+              "summary": "3D CAD for mechanical components, enclosures, and assemblies.",
+              "bullets": [
+                "Created simple parts and assemblies for mechanical concepts and mounts.",
+                "Considered tolerances and clearances when modelling moving parts.",
+                "Prepared views and exports suitable for reports and presentations."
+              ],
+              "levels": [
+                { "label": "Part modelling", "value": 80 },
+                { "label": "Assemblies", "value": 74 },
+                { "label": "Documentation", "value": 72 }
+              ]
+            },
+            "davinci": {
+              "title": "DaVinci Resolve",
+              "summary": "Video editing and colour grading for technical demos and creative projects.",
+              "bullets": [
+                "Cut and arranged clips to clearly communicate project stories.",
+                "Adjusted colour, contrast, and audio balance for polished results.",
+                "Exported versions optimised for sharing online and in portfolios."
+              ],
+              "levels": [
+                { "label": "Editing workflow", "value": 84 },
+                { "label": "Colour & audio", "value": 80 },
+                { "label": "Motion & titles", "value": 76 }
+              ]
+            },
+            "proteus": {
+              "title": "Proteus",
+              "summary": "Simulation environment for embedded and electronics projects.",
+              "bullets": [
+                "Simulated microcontroller circuits before building physical prototypes.",
+                "Verified sensor, actuator, and timing behaviour virtually.",
+                "Captured schematics that map clearly to breadboard or PCB layouts."
+              ],
+              "levels": [
+                { "label": "Circuit design", "value": 82 },
+                { "label": "MCU simulation", "value": 80 },
+                { "label": "Debugging", "value": 78 }
+              ]
+            },
+            "java": {
+              "title": "Java",
+              "summary": "Object‑oriented programming for problem solving and desktop applications.",
+              "bullets": [
+                "Practised core syntax, classes, and collections for structured code.",
+                "Implemented small utilities and logic‑heavy programs.",
+                "Focused on readable naming and separation of concerns."
+              ],
+              "levels": [
+                { "label": "OOP fundamentals", "value": 78 },
+                { "label": "Data structures", "value": 72 },
+                { "label": "Problem solving", "value": 76 }
+              ]
+            },
+            "python": {
+              "title": "Python",
+              "summary": "General‑purpose scripting for experiments, data exploration, and automation.",
+              "bullets": [
+                "Wrote small scripts to analyse data from simulations and experiments.",
+                "Explored libraries for numerical work and simple visualisations.",
+                "Used clear, commented code to make experiments reproducible."
+              ],
+              "levels": [
+                { "label": "Scripting basics", "value": 82 },
+                { "label": "Data handling", "value": 78 },
+                { "label": "Automation", "value": 74 }
+              ]
+            },
+            "cpp": {
+              "title": "C/C++",
+              "summary": "Low‑level programming for embedded systems and performance‑sensitive code.",
+              "bullets": [
+                "Worked with microcontroller‑style code structures and hardware registers.",
+                "Thought carefully about memory, timing, and error handling.",
+                "Kept code modular to make experiments easier to change and debug."
+              ],
+              "levels": [
+                { "label": "Embedded basics", "value": 80 },
+                { "label": "Memory awareness", "value": 76 },
+                { "label": "Debugging", "value": 75 }
+              ]
+            }
+          }
+        </script>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--border" aria-labelledby="contact-title">
+      <div class="shell">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Contact</p>
+          <div class="section-header-main">
+            <h2 id="contact-title" class="section-title">Let’s collaborate</h2>
+            <p class="section-description">
+              Whether you’re exploring a new product, refining an existing experience, or need a
+              partner for a technical project, I’d be happy to connect.
+            </p>
+          </div>
+        </header>
+
+        <div class="contact-layout">
+          <form class="contact-form reveal" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+              <p class="field-error" data-error-for="name"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                inputmode="email"
+                required
+              />
+              <p class="field-error" data-error-for="email"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                minlength="10"
+                required
+              ></textarea>
+              <p class="field-error" data-error-for="message"></p>
+            </div>
+
+            <button class="btn btn-primary" type="submit">
+              Send message
+            </button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+
+          <aside class="contact-aside reveal">
+            <h3 class="contact-aside-title">Signals</h3>
+            <ul class="contact-links">
+              <li>
+                <a href="https://github.com/rudresh1565" target="_blank" rel="noreferrer">
+                  GitHub (@rudresh1565)
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/rudrasmh/" target="_blank" rel="noreferrer">
+                  Instagram (@rudrasmh)
+                </a>
+              </li>
+              <li>
+                <a href="mailto:rudrasmh@gmail.com">rudrasmh@gmail.com</a>
+              </li>
+            </ul>
+            <p class="contact-note">
+              Prefer async communication. Share a brief context and any relevant links;
+              I’ll follow up with next steps or clarifying questions.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-shell">
+      <p class="footer-meta">
+        © <span id="year"></span> Rudra. Crafted with semantic HTML, modern CSS, and vanilla JS.
+      </p>
+      <p class="footer-secondary">
+        Inspired by structured, mentorship‑driven learning experiences like
+        <a href="https://designlab.com/" target="_blank" rel="noreferrer">Designlab</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
